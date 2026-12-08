@@ -66,3 +66,35 @@ The goal is to maintain a structured record of my learning, strengthen my progra
 | **Learning Status** | In Progress |
 
 ---
+
+## 🗺️ Learning Roadmap
+
+My learning roadmap covers the following technologies and concepts:
+
+### 🌐 Frontend Development
+- [ ] HTML5
+- [ ] CSS3
+- [ ] Responsive Web Design
+- [ ] JavaScript
+- [ ] React.js
+
+### ⚙️ Backend Development
+- [ ] Node.js
+- [ ] Express.js
+- [ ] REST APIs
+- [ ] MongoDB
+
+### 📱 Mobile App Development
+- [ ] Mobile Application Fundamentals
+- [ ] Mobile UI Development
+- [ ] Application Development Projects
+
+### 🔧 Development Tools
+- [ ] Git
+- [ ] GitHub
+- [ ] VS Code
+- [ ] Command Line / Terminal
+
+*Progress will be updated as I learn and complete each topic.*
+
+---
