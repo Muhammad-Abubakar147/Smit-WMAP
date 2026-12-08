@@ -41,3 +41,10 @@ Welcome to my **SMIT-WMAP** repository!
 This repository documents my complete learning journey through the **Web and Mobile App Development (WMAP)** course at **Saylani Mass IT Training (SMIT)**.
 
 Here, I will continuously upload and maintain everything I learn throughout the course, including:
+
+- 📚 Lecture-wise and class-wise learning materials.
+- 💻 HTML, CSS, JavaScript, and programming practice.
+- 📝 Assignments and coding exercises.
+- 🛠️ Practical implementations and experiments.
+- 🚀 Projects developed during the course.
+- 📂 Code examples and important concepts.
