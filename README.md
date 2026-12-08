@@ -14,3 +14,8 @@ Building skills, writing code, and turning ideas into real-world applications.
 <img src="https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge" />
 
 <br/><br/>
+**Learning by Doing | Practicing | Building | Growing**
+
+</div>
+
+---
