@@ -130,3 +130,21 @@ Technologies and tools associated with my learning journey:
 </div>
 
 ---
+
+
+## 📈 Learning Progress
+
+I believe consistency and practical implementation are essential for becoming a skilled developer.
+
+This section will track my progress throughout the course.
+
+| Area | Status |
+|---|---|
+| HTML Fundamentals | In Progress |
+| CSS Fundamentals | Upcoming |
+| JavaScript | Upcoming |
+| React.js | Upcoming |
+| Backend Development | Upcoming |
+| Mobile App Development | Upcoming |
+
+---
