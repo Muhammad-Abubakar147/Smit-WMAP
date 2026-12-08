@@ -33,3 +33,11 @@ Building skills, writing code, and turning ideas into real-world applications.
 - [Connect With Me](#-connect-with-me)
 
 ---
+
+## 📖 About This Repository
+
+Welcome to my **SMIT-WMAP** repository!
+
+This repository documents my complete learning journey through the **Web and Mobile App Development (WMAP)** course at **Saylani Mass IT Training (SMIT)**.
+
+Here, I will continuously upload and maintain everything I learn throughout the course, including:
