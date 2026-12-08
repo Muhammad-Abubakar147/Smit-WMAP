@@ -98,3 +98,13 @@ My learning roadmap covers the following technologies and concepts:
 *Progress will be updated as I learn and complete each topic.*
 
 ---
+
+## 📂 Course Structure
+
+The repository is organized to keep the learning material easy to understand and navigate.
+
+Each class or lecture has its own folder containing the relevant source code, exercises, and practical work.
+
+The structure will evolve as the course progresses.
+
+---
