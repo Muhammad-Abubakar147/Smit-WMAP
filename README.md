@@ -53,3 +53,16 @@ Here, I will continuously upload and maintain everything I learn throughout the 
 The goal is to maintain a structured record of my learning, strengthen my programming fundamentals, and gradually develop practical web and mobile application development skills.
 
 --
+
+## 🎓 Course Information
+
+| Detail | Information |
+|---|---|
+| **Course** | Web & Mobile App Development |
+| **Abbreviation** | WMAP |
+| **Institute** | Saylani Mass IT Training (SMIT) |
+| **Student** | Muhammad Abubakar |
+| **Repository** | SMIT-WMAP |
+| **Learning Status** | In Progress |
+
+---
