@@ -148,3 +148,43 @@ This section will track my progress throughout the course.
 | Mobile App Development | Upcoming |
 
 ---
+
+## 🚀 Projects & Practical Work
+
+This section will showcase the projects and practical implementations I develop during my SMIT course.
+
+| Project | Description | Status |
+|---|---|---|
+| Coming Soon | Projects will be added here as I progress. | Planned |
+
+---
+
+## 🤝 Connect With Me
+
+I'm always interested in learning, sharing knowledge, and connecting with fellow developers.
+
+<div align="center">
+
+<a href="https://github.com/Muhammad-Abubakar147">
+<img src="https://img.shields.io/badge/GitHub-Muhammad--Abubakar147-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/muhammadabakar147/">
+<img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Abubakar-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌱 Learn. Build. Improve. Repeat.
+
+**Every line of code is another step forward.**
+
+*This repository is a continuous record of my learning, practice, and growth as a developer.*
+
+⭐ If you find this repository useful, consider giving it a star!
+
+</div>
