@@ -19,3 +19,17 @@ Building skills, writing code, and turning ideas into real-world applications.
 </div>
 
 ---
+
+## 📌 Table of Contents
+
+- [About This Repository](#-about-this-repository)
+- [Course Information](#-course-information)
+- [Learning Roadmap](#-learning-roadmap)
+- [Course Structure](#-course-structure)
+- [Repository Structure](#-repository-structure)
+- [Technologies & Tools](#-technologies--tools)
+- [Learning Progress](#-learning-progress)
+- [Projects & Practical Work](#-projects--practical-work)
+- [Connect With Me](#-connect-with-me)
+
+---
