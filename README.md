@@ -108,3 +108,25 @@ Each class or lecture has its own folder containing the relevant source code, ex
 The structure will evolve as the course progresses.
 
 ---
+
+## 🛠️ Technologies & Tools
+
+Technologies and tools associated with my learning journey:
+
+<div align="center">
+
+### Languages & Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
+
+---
