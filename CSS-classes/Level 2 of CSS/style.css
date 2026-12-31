@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    text-shadow: 0cqi;
+    text-decoration: aliceblue;
+    text-transform: capitalize;
+    color: aqua;
+    background-color: rgb(192, 39, 39);
+    width: 200px;
+    border-width : 3px;
+    border-style: dotted;
+    border-color: black;
+
+}
+
+p{
+    border: 2px;
+    width:none;
+    text-align: center;
+    
+
+}
